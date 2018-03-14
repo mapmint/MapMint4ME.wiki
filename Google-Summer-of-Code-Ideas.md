@@ -28,9 +28,7 @@ A prior understanding (or eagerness to learn for some) about the following topic
 * Prior knowledge of GIS, and Interoperability
 
 **Mentor:**
-[Gérald Fenoy](https://wiki.osgeo.org/wiki/User:Djay)
-
-[Rajat Shinde](https://wiki.osgeo.org/wiki/User:Rajatshinde)
+[Gérald Fenoy](https://wiki.osgeo.org/wiki/User:Djay), [Rajat Shinde](https://wiki.osgeo.org/wiki/User:Rajatshinde)
 
 ## Project Idea 2
 ### This idea could be your idea. We are open to considering your proposals with your own project ideas.
