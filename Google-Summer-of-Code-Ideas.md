@@ -29,6 +29,7 @@ A prior understanding (or eagerness to learn for some) about the following topic
 
 **Mentor:**
 [Gérald Fenoy](https://wiki.osgeo.org/wiki/User:Djay)
+
 [Rajat Shinde](https://wiki.osgeo.org/wiki/User:Rajatshinde)
 
 ## Project Idea 2
